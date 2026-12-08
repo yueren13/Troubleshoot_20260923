@@ -181,3 +181,40 @@ YResolution : (613849, 524288)
 ResolutionUnit : 2
 Software : GIMP 2.10.36
 
+
+
+###++++###
+
+from pathlib import Path
+import pandas as pd
+
+SAMPLE_SHEET = Path("/path/to/your/original/samples.csv")
+
+mpp = {
+    "BM0136506": 0.7794172910571392,
+    "BM0118717": 0.8168224349742732,
+    "BM0118716": 0.7707094746980284,
+    "BM0118666": 0.8540115615308455,
+}
+
+df = pd.read_csv(
+    SAMPLE_SHEET,
+    dtype=str,
+    keep_default_na=False,
+)
+
+for col in ["image_mpp_x", "image_mpp_y"]:
+    if col not in df.columns:
+        df[col] = ""
+
+    for sample, value in mpp.items():
+        df.loc[df["sample_id"] == sample, col] = str(value)
+
+OUTPUT = SAMPLE_SHEET.with_name(
+    SAMPLE_SHEET.stem + "_mpp_calibrated.csv"
+)
+
+df.to_csv(OUTPUT, index=False)
+
+display(df[["sample_id", "image_mpp_x", "image_mpp_y"]])
+print("Saved:", OUTPUT)
