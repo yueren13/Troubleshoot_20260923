@@ -1,0 +1,9 @@
+ROOT="/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104"
+
+FIX="$(dirname "$ROOT")/VisiumHD_v5_1_Terminal_Handoff_20261208"
+
+# Preview
+python "$FIX/apply_fix.py" "$ROOT"
+
+# Install
+python "$FIX/apply_fix.py" "$ROOT" --apply
