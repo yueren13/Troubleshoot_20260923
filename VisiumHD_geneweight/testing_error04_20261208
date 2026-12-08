@@ -1,0 +1,36 @@
+print(setup["center"].workspace)
+
+
+ROOT="/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104"
+
+PY="/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python"
+
+cd "$ROOT"
+
+
+"$PY" -u - <<'PY'
+from vhd.center.controller import ProjectCenter
+
+WORKSPACE = "/REPLACE/WITH/YOUR/EXISTING/WORKSPACE"
+SAMPLE = "Project__BM0136506"
+
+center = ProjectCenter.open(WORKSPACE)
+
+plan = center.plan([SAMPLE])
+ready = [p for p in plan if p["status"] == "ready"]
+
+print("Ready stages:", ready, flush=True)
+
+if len(ready) != 1 or ready[0]["action"] != "ingest_raw":
+    raise RuntimeError(
+        "Unexpected ready stage. Inspect the project before proceeding."
+    )
+
+result = center.run_until_review(
+    samples=[SAMPLE],
+    confirmed=True,
+    max_actions=1,
+)
+
+print(result, flush=True)
+PY
