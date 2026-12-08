@@ -1,0 +1,49 @@
+import sys
+import subprocess
+
+WORKER_PYTHON = (
+    "/home/domino/reny28/Projects/Visium_projects/"
+    "TBIO-8057/env/gpu_env/.venv/bin/python"
+)
+
+interpreters = {
+    "Current notebook kernel": sys.executable,
+    "Configured spatial worker": WORKER_PYTHON,
+}
+
+test_code = """
+import sys
+print("Python:", sys.executable, flush=True)
+
+import scipy
+print("SciPy:", scipy.__version__, flush=True)
+
+import scipy.linalg
+print("SciPy linear algebra: OK", flush=True)
+
+import scipy.sparse.linalg
+print("SciPy sparse linear algebra: OK", flush=True)
+
+import scanpy
+print("Scanpy import: OK", flush=True)
+"""
+
+for name, python in interpreters.items():
+    print("\\n" + "=" * 70, flush=True)
+    print(name, flush=True)
+    print(python, flush=True)
+
+    try:
+        result = subprocess.run(
+            [python, "-B", "-u", "-c", test_code],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            timeout=120,
+        )
+
+        print(result.stdout, flush=True)
+        print("Exit code:", result.returncode)
+
+    except Exception as e:
+        print(type(e).__name__, str(e))
