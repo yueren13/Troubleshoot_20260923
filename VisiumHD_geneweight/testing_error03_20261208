@@ -1,0 +1,29 @@
+import sys
+import subprocess
+
+result = subprocess.run(
+    [
+        sys.executable,
+        "-u",
+        "-c",
+        """
+import socket
+print("Host:", socket.gethostname(), flush=True)
+
+import scanpy
+import scipy.linalg.cython_lapack
+import scipy.linalg._cythonized_array_utils
+
+print("Scanpy:", scanpy.__file__)
+print("LAPACK:", scipy.linalg.cython_lapack.__file__)
+print("All imports successful.")
+"""
+    ],
+    capture_output=True,
+    text=True,
+    timeout=120,
+)
+
+print(result.stdout)
+print(result.stderr)
+print("Exit code:", result.returncode)
