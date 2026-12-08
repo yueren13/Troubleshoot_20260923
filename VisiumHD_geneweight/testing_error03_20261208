@@ -27,3 +27,15 @@ print("All imports successful.")
 print(result.stdout)
 print(result.stderr)
 print("Exit code:", result.returncode)
+
+
+
+
+Host: 268b3c3e484f
+Scanpy: /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/scanpy/__init__.py
+LAPACK: /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/scipy/linalg/cython_lapack.cpython-313-x86_64-linux-gnu.so
+All imports successful.
+
+
+Exit code: 0
+SUBMIT Project__BM0136506 / ingest_raw | GPU None | log: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0136506/run01/reports/worker_ingest_raw.log
