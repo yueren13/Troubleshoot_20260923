@@ -1,0 +1,20 @@
+from pathlib import Path
+import runpy
+
+ROOT = Path(
+    "/home/domino/reny28/Projects/ShortProject/"
+    "VisiumHD_pipeline_test/"
+    "VisiumHD_Pipeline_v5_1_Dual_Method_20261104"
+)
+
+FIX = ROOT.parent / (
+    "VisiumHD_v5_1_Ingest_Startup_Fix_20261208"
+)
+
+installer = runpy.run_path(str(FIX / "apply_fix.py"))
+
+# Preview
+installer["apply_fix"](ROOT, apply=False)
+
+# Install
+installer["apply_fix"](ROOT, apply=True)
