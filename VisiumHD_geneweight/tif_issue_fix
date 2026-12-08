@@ -1,0 +1,35 @@
+###   step01   ###
+
+STUDY="/home/domino/reny28/Projects/ShortProject/visiumhd_vendorcompare/Singulomics/P-20260107-0001"
+
+ROOT="/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104"
+
+PY="/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python"
+
+"$PY" -B -u "$STUDY/repair_pending_image_mpp_20261208.py" \
+    --root "$ROOT" \
+    --workspace "$STUDY/VisiumHDProjectCenter01" \
+    --sheet "$STUDY/samples_mpp_calibrated.csv"
+
+###   step02   ###
+
+"$PY" -B -u "$STUDY/repair_pending_image_mpp_20261208.py" \
+    --root "$ROOT" \
+    --workspace "$STUDY/VisiumHDProjectCenter01" \
+    --sheet "$STUDY/samples_mpp_calibrated.csv" \
+    --apply \
+    --revision REPLACE_WITH_PREVIEW_REVISION
+
+###   step03    ###
+cd "$ROOT"
+
+"$PY" -u -m vhd.center.terminal \
+    --workspace "$STUDY/VisiumHDProjectCenter01" \
+    --sample Project__BM0136506
+
+"$PY" -u -m vhd.center.terminal \
+    --workspace "$STUDY/VisiumHDProjectCenter01" \
+    --sample Project__BM0136506 \
+    --revision REPLACE_WITH_NEW_REVISION \
+    --max-actions 1 \
+    --execute
