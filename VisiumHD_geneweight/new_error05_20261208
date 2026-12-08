@@ -100,3 +100,84 @@ for row in project["rows"]:
 
         except Exception as e:
             print("TIFF inspection failed:", repr(e))
+
+
+
+
+
+
+
+###======###
+<tifffile.TiffPage 0 @8> <tifffile.imagej_metadata> raised ValueError('invalid ImageJ metadata')
+
+===========================================================================
+Sample: BM0136506
+Image: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/images/BM0136506.tif
+Configured MPP:  
+Configured coordinate transform: 
+Space Ranger MPP: 0.7794172910571392
+Space Ranger scale factors: {'spot_diameter_fullres': 2.566019541710911, 'bin_size_um': 2.0, 'microns_per_pixel': 0.7794172910571392, 'tissue_lowres_scalef': 0.05995803, 'fiducial_diameter_fullres': 423.3932243823003, 'tissue_hires_scalef': 0.5995803, 'regist_target_img_scalef': 0.5995803}
+OpenSlide format: None
+TIFF shape: (10007, 9960, 3)
+TIFF axes: YXS
+TIFF dtype: uint8
+OME-TIFF: False
+XResolution : (10763951, 8388608)
+YResolution : (10764899, 8388608)
+ResolutionUnit : 2
+Software : GIMP 2.10.36
+
+===========================================================================
+Sample: BM0118717
+Image: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/images/BM0118717.tif
+Configured MPP:  
+Configured coordinate transform: 
+Space Ranger MPP: 0.8168224349742732
+Space Ranger scale factors: {'spot_diameter_fullres': 2.448512570621291, 'bin_size_um': 2.0, 'microns_per_pixel': 0.8168224349742732, 'tissue_lowres_scalef': 0.05880047, 'fiducial_diameter_fullres': 404.004574152513, 'tissue_hires_scalef': 0.5880047, 'regist_target_img_scalef': 0.5880047}
+<tifffile.TiffPage 0 @8> <tifffile.imagej_metadata> raised ValueError('invalid ImageJ metadata')
+<tifffile.TiffPage 0 @8> <tifffile.imagej_metadata> raised ValueError('invalid ImageJ metadata')
+OpenSlide format: None
+TIFF shape: (9753, 10204, 3)
+TIFF axes: YXS
+TIFF dtype: uint8
+OME-TIFF: False
+XResolution : (5135363, 4194304)
+YResolution : (641977, 524288)
+ResolutionUnit : 2
+Software : GIMP 2.10.36
+
+===========================================================================
+Sample: BM0118716
+Image: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/images/BM0118716.tif
+Configured MPP:  
+Configured coordinate transform: 
+Space Ranger MPP: 0.7707094746980284
+Space Ranger scale factors: {'spot_diameter_fullres': 2.595011564874844, 'bin_size_um': 2.0, 'microns_per_pixel': 0.7707094746980284, 'tissue_lowres_scalef': 0.060784116, 'fiducial_diameter_fullres': 428.1769082043494, 'tissue_hires_scalef': 0.60784113, 'regist_target_img_scalef': 0.60784113}
+OpenSlide format: None
+TIFF shape: (9871, 9802, 3)
+TIFF axes: YXS
+TIFF dtype: uint8
+OME-TIFF: False
+XResolution : (5443485, 4194304)
+YResolution : (10887927, 8388608)
+ResolutionUnit : 2
+Software : GIMP 2.10.38
+
+===========================================================================
+Sample: BM0118666
+Image: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/images/BM0118666.tif
+Configured MPP:  
+Configured coordinate transform: 
+Space Ranger MPP: 0.8540115615308455
+Space Ranger scale factors: {'spot_diameter_fullres': 2.341888670002231, 'bin_size_um': 2.0, 'microns_per_pixel': 0.8540115615308455, 'tissue_lowres_scalef': 0.059571087, 'fiducial_diameter_fullres': 386.41163055036816, 'tissue_hires_scalef': 0.5957109, 'regist_target_img_scalef': 0.5957109}
+<tifffile.TiffPage 0 @8> <tifffile.imagej_metadata> raised ValueError('invalid ImageJ metadata')
+OpenSlide format: None
+TIFF shape: (9892, 10072, 3)
+TIFF axes: YXS
+TIFF dtype: uint8
+OME-TIFF: False
+XResolution : (613795, 524288)
+YResolution : (613849, 524288)
+ResolutionUnit : 2
+Software : GIMP 2.10.36
+
