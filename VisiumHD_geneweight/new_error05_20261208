@@ -1,0 +1,102 @@
+from pathlib import Path
+import json
+import tifffile
+import openslide
+
+PROJECT = Path(
+    "/stash/results/dev/reny28/2026/"
+    "vendor_ev_visiumhd/P-20260107-0001/"
+    "control/run01/"
+    "resolved_project_5a0c94339371b535.json"
+)
+
+project = json.loads(PROJECT.read_text())
+
+for row in project["rows"]:
+
+    image = Path(row["segmentation_image"])
+
+    scales_path = (
+        Path(row["spaceranger_outs"])
+        / "binned_outputs"
+        / "square_002um"
+        / "spatial"
+        / "scalefactors_json.json"
+    )
+
+    print("\n" + "=" * 75)
+    print("Sample:", row["sample_id"])
+    print("Image:", image)
+
+    print(
+        "Configured MPP:",
+        row.get("image_mpp_x"),
+        row.get("image_mpp_y"),
+    )
+
+    print(
+        "Configured coordinate transform:",
+        row.get("tenx_to_image_affine"),
+    )
+
+    try:
+        scales = json.loads(scales_path.read_text())
+
+        print(
+            "Space Ranger MPP:",
+            scales.get("microns_per_pixel"),
+        )
+
+        print(
+            "Space Ranger scale factors:",
+            scales,
+        )
+
+    except Exception as e:
+        print("Scale-factor inspection failed:", repr(e))
+
+    try:
+        image_format = openslide.OpenSlide.detect_format(
+            str(image)
+        )
+
+        print("OpenSlide format:", image_format)
+
+        if image_format:
+            with openslide.OpenSlide(str(image)) as slide:
+                print("Dimensions:", slide.dimensions)
+                print(
+                    "Scanner MPP:",
+                    slide.properties.get("openslide.mpp-x"),
+                    slide.properties.get("openslide.mpp-y"),
+                )
+
+    except Exception as e:
+        print("OpenSlide inspection failed:", repr(e))
+
+    if image.suffix.lower() in {".tif", ".tiff"}:
+        try:
+            with tifffile.TiffFile(image) as tif:
+                page = tif.pages[0]
+
+                print("TIFF shape:", page.shape)
+                print("TIFF axes:", page.axes)
+                print("TIFF dtype:", page.dtype)
+                print("OME-TIFF:", tif.is_ome)
+
+                for name in [
+                    "XResolution",
+                    "YResolution",
+                    "ResolutionUnit",
+                    "Software",
+                ]:
+                    tag = page.tags.get(name)
+
+                    print(
+                        name,
+                        ":",
+                        tag.value if tag else None,
+                    )
+
+        except Exception as e:
+            print("TIFF inspection failed:", repr(e))
