@@ -1,0 +1,40 @@
+
+
+ROOT="/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104"
+
+FIX="$(dirname "$ROOT")/VisiumHD_v5_1_Reference_MPP_Staggered_Ingest_20261208"
+
+python "$FIX/apply_fix.py" "$ROOT"
+
+###=====###
+
+python "$FIX/apply_fix.py" "$ROOT" --apply
+
+###=====###
+
+python - <<'PY'
+import json
+from pathlib import Path
+
+p = Path(
+    "/stash/results/dev/reny28/2026/"
+    "vendor_ev_visiumhd/P-20260107-0001/"
+    "control/run01/"
+    "resolved_project_15c2fb3f64c7dfa7.json"
+)
+
+project = json.loads(p.read_text())
+
+for row in project["rows"]:
+    print({
+        k: row.get(k)
+        for k in [
+            "sample_id",
+            "image_mpp_mode",
+            "image_mpp_x",
+            "image_mpp_y",
+            "source_mpp",
+            "tenx_to_image_affine",
+        ]
+    })
+PY
