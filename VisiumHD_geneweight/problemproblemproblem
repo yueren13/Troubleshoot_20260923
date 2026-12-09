@@ -16,3 +16,9 @@ AssertionError: /home/domino/Projects/ShortProject/visiumhd_vendorcompare/Singul
 ###======###
 
 %run ./install_vhd_automatic_reference_mpp.py
+
+
+INSTALL BLOCKED: ValueError: Could not identify a unique patched reference-MPP if/else in ingest(). Keep the installed source unchanged.
+An exception has occurred, use %tb to see the full traceback.
+
+SystemExit: 1
