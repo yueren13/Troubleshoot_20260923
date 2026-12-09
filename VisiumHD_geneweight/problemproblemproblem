@@ -96,3 +96,714 @@ for row in project["rows"]:
         with p.open("rb") as f:
             f.seek(max(0, p.stat().st_size - 12000))
             print(f.read().decode("utf-8", errors="replace"))
+
+###============###
+
+Workspace: /home/domino/reny28/Projects/ShortProject/visiumhd_vendorcompare/Singulomics/P-20260107-0001/VisiumHDProjectCenter01
+Revision: 38
+
+================================================================================
+SAMPLE: Project__BM0136506
+02_qc_complete.json : EXISTS
+bins_qc_obs.parquet : EXISTS
+bins_annotated_obs.parquet : MISSING
+Zarr: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0136506.zarr
+Zarr exists: False
+
+Controller jobs:
+28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py\"\\x1b[0m, line \\x1b[35m36\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"cuda/core/_launcher.pyx\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35minit cuda.core._launcher\\x1b[0m\\n\\x1b[1;35mImportError\\x1b[0m: \\x1b[35m/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted\\x1b[0m'), ('Project__BM0118716', 'Worker failed (exit=1). Full log: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0118716/run01/reports/worker_assemble_bins.log\\n/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_5157476c6b199bbd.json --sample Project__BM0118716 --action assemble_bins\\nBIN_MASTER_CHECKPOINT create: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118716.zarr\\nTraceback (most recent call last):\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m198\\x1b[0m, in \\x1b[35m_run_module_as_main\\x1b[0m\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m88\\x1b[0m, in \\x1b[35m_run_code\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m27\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m25\\x1b[0m, in \\x1b[35mmain\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py\"\\x1b[0m, line \\x1b[35m98\\x1b[0m, in \\x1b[35mrun_action\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py\"\\x1b[0m, line \\x1b[35m262\\x1b[0m, in \\x1b[35mensure_bin_master\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/master.py\"\\x1b[0m, line \\x1b[35m85\\x1b[0m, in \\x1b[35massemble_master\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/adapters/assemble.py\"\\x1b[0m, line \\x1b[35m49\\x1b[0m, in \\x1b[35massemble\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/__init__.py\"\\x1b[0m, line \\x1b[35m47\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/datasets.py\"\\x1b[0m, line \\x1b[35m19\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/operations/aggregate.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/__init__.py\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/aspect.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/__init__.py\"\\x1b[0m, line \\x1b[35m35\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/device_init.py\"\\x1b[0m, line \\x1b[35m6\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/cg.py\"\\x1b[0m, line \\x1b[35m5\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/extending.py\"\\x1b[0m, line \\x1b[35m17\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/__init__.py\"\\x1b[0m, line \\x1b[35m10\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/context.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/typeof.py\"\\x1b[0m, line \\x1b[35m19\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py\"\\x1b[0m, line \\x1b[35m36\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"cuda/core/_launcher.pyx\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35minit cuda.core._launcher\\x1b[0m\\n\\x1b[1;35mImportError\\x1b[0m: \\x1b[35m/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted\\x1b[0m')]"
+  }
+}
+
+ status_assemble_bins.json
+Modified: 2026-12-09 13:13:23
+{
+  "sample": "Project__BM0136506",
+  "action": "assemble_bins",
+  "status": "failed",
+  "error": "ImportError('/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted')",
+  "elapsed_seconds": 14.388635635375977
+}
+
+ status_bin_qc.json
+Modified: 2026-12-09 12:37:18
+{
+  "sample": "Project__BM0136506",
+  "entry_stage": "raw",
+  "action": "bin_qc",
+  "status": "complete",
+  "elapsed_seconds": 148.08457684516907,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+ status_measure_he.json
+Modified: 2026-12-08 22:39:00
+{
+  "sample": "Project__BM0136506",
+  "entry_stage": "raw",
+  "action": "measure_he",
+  "status": "complete",
+  "elapsed_seconds": 88.73594355583191,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+ status_ingest_raw.json
+Modified: 2026-12-08 22:37:12
+{
+  "sample": "Project__BM0136506",
+  "entry_stage": "raw",
+  "action": "ingest_raw",
+  "status": "complete",
+  "elapsed_seconds": 162.93068504333496,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+Latest worker log: worker_assemble_bins.log
+Modified: 2026-12-09 13:13:25
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_5157476c6b199bbd.json --sample Project__BM0136506 --action assemble_bins
+BIN_MASTER_CHECKPOINT create: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0136506.zarr
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py", line 27, in <module>
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py", line 25, in main
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py", line 98, in run_action
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py", line 262, in ensure_bin_master
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/master.py", line 85, in assemble_master
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/adapters/assemble.py", line 49, in assemble
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/__init__.py", line 47, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/datasets.py", line 19, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/operations/aggregate.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/__init__.py", line 1, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/aspect.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/__init__.py", line 35, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/device_init.py", line 6, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/cg.py", line 5, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/extending.py", line 17, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/__init__.py", line 10, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/context.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/typeof.py", line 19, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py", line 36, in <module>
+  File "cuda/core/_launcher.pyx", line 1, in init cuda.core._launcher
+ImportError: /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted
+
+
+================================================================================
+SAMPLE: Project__BM0118717
+02_qc_complete.json : EXISTS
+bins_qc_obs.parquet : EXISTS
+bins_annotated_obs.parquet : MISSING
+Zarr: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118717.zarr
+Zarr exists: False
+
+Controller jobs:
+28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py\"\\x1b[0m, line \\x1b[35m36\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"cuda/core/_launcher.pyx\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35minit cuda.core._launcher\\x1b[0m\\n\\x1b[1;35mImportError\\x1b[0m: \\x1b[35m/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted\\x1b[0m'), ('Project__BM0118716', 'Worker failed (exit=1). Full log: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0118716/run01/reports/worker_assemble_bins.log\\n/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_5157476c6b199bbd.json --sample Project__BM0118716 --action assemble_bins\\nBIN_MASTER_CHECKPOINT create: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118716.zarr\\nTraceback (most recent call last):\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m198\\x1b[0m, in \\x1b[35m_run_module_as_main\\x1b[0m\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m88\\x1b[0m, in \\x1b[35m_run_code\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m27\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m25\\x1b[0m, in \\x1b[35mmain\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py\"\\x1b[0m, line \\x1b[35m98\\x1b[0m, in \\x1b[35mrun_action\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py\"\\x1b[0m, line \\x1b[35m262\\x1b[0m, in \\x1b[35mensure_bin_master\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/master.py\"\\x1b[0m, line \\x1b[35m85\\x1b[0m, in \\x1b[35massemble_master\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/adapters/assemble.py\"\\x1b[0m, line \\x1b[35m49\\x1b[0m, in \\x1b[35massemble\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/__init__.py\"\\x1b[0m, line \\x1b[35m47\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/datasets.py\"\\x1b[0m, line \\x1b[35m19\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/operations/aggregate.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/__init__.py\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/aspect.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/__init__.py\"\\x1b[0m, line \\x1b[35m35\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/device_init.py\"\\x1b[0m, line \\x1b[35m6\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/cg.py\"\\x1b[0m, line \\x1b[35m5\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/extending.py\"\\x1b[0m, line \\x1b[35m17\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/__init__.py\"\\x1b[0m, line \\x1b[35m10\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/context.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/typeof.py\"\\x1b[0m, line \\x1b[35m19\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py\"\\x1b[0m, line \\x1b[35m36\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"cuda/core/_launcher.pyx\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35minit cuda.core._launcher\\x1b[0m\\n\\x1b[1;35mImportError\\x1b[0m: \\x1b[35m/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted\\x1b[0m')]"
+  }
+}
+
+ status_assemble_bins.json
+Modified: 2026-12-09 13:13:23
+{
+  "sample": "Project__BM0118717",
+  "action": "assemble_bins",
+  "status": "failed",
+  "error": "ImportError('/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted')",
+  "elapsed_seconds": 14.387606382369995
+}
+
+ status_bin_qc.json
+Modified: 2026-12-09 12:37:22
+{
+  "sample": "Project__BM0118717",
+  "entry_stage": "raw",
+  "action": "bin_qc",
+  "status": "complete",
+  "elapsed_seconds": 152.7497444152832,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+ status_measure_he.json
+Modified: 2026-12-08 22:53:10
+{
+  "sample": "Project__BM0118717",
+  "entry_stage": "raw",
+  "action": "measure_he",
+  "status": "complete",
+  "elapsed_seconds": 91.94507908821106,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+ status_ingest_raw.json
+Modified: 2026-12-08 22:48:02
+{
+  "sample": "Project__BM0118717",
+  "entry_stage": "raw",
+  "action": "ingest_raw",
+  "status": "complete",
+  "elapsed_seconds": 179.4512963294983,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+Latest worker log: worker_assemble_bins.log
+Modified: 2026-12-09 13:13:25
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_5157476c6b199bbd.json --sample Project__BM0118717 --action assemble_bins
+BIN_MASTER_CHECKPOINT create: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118717.zarr
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py", line 27, in <module>
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py", line 25, in main
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py", line 98, in run_action
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py", line 262, in ensure_bin_master
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/master.py", line 85, in assemble_master
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/adapters/assemble.py", line 49, in assemble
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/__init__.py", line 47, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/datasets.py", line 19, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/operations/aggregate.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/__init__.py", line 1, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/aspect.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/__init__.py", line 35, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/device_init.py", line 6, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/cg.py", line 5, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/extending.py", line 17, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/__init__.py", line 10, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/context.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/typeof.py", line 19, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py", line 36, in <module>
+  File "cuda/core/_launcher.pyx", line 1, in init cuda.core._launcher
+ImportError: /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted
+
+
+================================================================================
+SAMPLE: Project__BM0118716
+02_qc_complete.json : EXISTS
+bins_qc_obs.parquet : EXISTS
+bins_annotated_obs.parquet : MISSING
+Zarr: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118716.zarr
+Zarr exists: False
+
+Controller jobs:
+28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py\"\\x1b[0m, line \\x1b[35m36\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"cuda/core/_launcher.pyx\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35minit cuda.core._launcher\\x1b[0m\\n\\x1b[1;35mImportError\\x1b[0m: \\x1b[35m/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted\\x1b[0m'), ('Project__BM0118716', 'Worker failed (exit=1). Full log: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0118716/run01/reports/worker_assemble_bins.log\\n/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_5157476c6b199bbd.json --sample Project__BM0118716 --action assemble_bins\\nBIN_MASTER_CHECKPOINT create: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118716.zarr\\nTraceback (most recent call last):\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m198\\x1b[0m, in \\x1b[35m_run_module_as_main\\x1b[0m\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m88\\x1b[0m, in \\x1b[35m_run_code\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m27\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m25\\x1b[0m, in \\x1b[35mmain\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py\"\\x1b[0m, line \\x1b[35m98\\x1b[0m, in \\x1b[35mrun_action\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py\"\\x1b[0m, line \\x1b[35m262\\x1b[0m, in \\x1b[35mensure_bin_master\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/master.py\"\\x1b[0m, line \\x1b[35m85\\x1b[0m, in \\x1b[35massemble_master\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/adapters/assemble.py\"\\x1b[0m, line \\x1b[35m49\\x1b[0m, in \\x1b[35massemble\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/__init__.py\"\\x1b[0m, line \\x1b[35m47\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/datasets.py\"\\x1b[0m, line \\x1b[35m19\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/operations/aggregate.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/__init__.py\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/aspect.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/__init__.py\"\\x1b[0m, line \\x1b[35m35\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/device_init.py\"\\x1b[0m, line \\x1b[35m6\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/cg.py\"\\x1b[0m, line \\x1b[35m5\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/extending.py\"\\x1b[0m, line \\x1b[35m17\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/__init__.py\"\\x1b[0m, line \\x1b[35m10\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/context.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/typeof.py\"\\x1b[0m, line \\x1b[35m19\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py\"\\x1b[0m, line \\x1b[35m36\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"cuda/core/_launcher.pyx\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35minit cuda.core._launcher\\x1b[0m\\n\\x1b[1;35mImportError\\x1b[0m: \\x1b[35m/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted\\x1b[0m')]"
+  }
+}
+
+ status_assemble_bins.json
+Modified: 2026-12-09 13:13:44
+{
+  "sample": "Project__BM0118716",
+  "action": "assemble_bins",
+  "status": "failed",
+  "error": "ImportError('/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted')",
+  "elapsed_seconds": 15.782742261886597
+}
+
+ status_bin_qc.json
+Modified: 2026-12-09 12:42:44
+{
+  "sample": "Project__BM0118716",
+  "entry_stage": "raw",
+  "action": "bin_qc",
+  "status": "complete",
+  "elapsed_seconds": 320.234601020813,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+ status_measure_he.json
+Modified: 2026-12-08 22:53:10
+{
+  "sample": "Project__BM0118716",
+  "entry_stage": "raw",
+  "action": "measure_he",
+  "status": "complete",
+  "elapsed_seconds": 92.22748970985413,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+ status_ingest_raw.json
+Modified: 2026-12-08 22:48:05
+{
+  "sample": "Project__BM0118716",
+  "entry_stage": "raw",
+  "action": "ingest_raw",
+  "status": "complete",
+  "elapsed_seconds": 180.27358198165894,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+Latest worker log: worker_assemble_bins.log
+Modified: 2026-12-09 13:13:46
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_5157476c6b199bbd.json --sample Project__BM0118716 --action assemble_bins
+BIN_MASTER_CHECKPOINT create: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118716.zarr
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py", line 27, in <module>
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py", line 25, in main
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py", line 98, in run_action
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py", line 262, in ensure_bin_master
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/master.py", line 85, in assemble_master
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/adapters/assemble.py", line 49, in assemble
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/__init__.py", line 47, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/datasets.py", line 19, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/operations/aggregate.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/__init__.py", line 1, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/aspect.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/__init__.py", line 35, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/device_init.py", line 6, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/cg.py", line 5, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/extending.py", line 17, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/__init__.py", line 10, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/context.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/typeof.py", line 19, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py", line 36, in <module>
+  File "cuda/core/_launcher.pyx", line 1, in init cuda.core._launcher
+ImportError: /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted
+
+
+================================================================================
+SAMPLE: Project__BM0118666
+02_qc_complete.json : EXISTS
+bins_qc_obs.parquet : EXISTS
+bins_annotated_obs.parquet : MISSING
+Zarr: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118666.zarr
+Zarr exists: False
+
+Controller jobs:
+28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py\"\\x1b[0m, line \\x1b[35m36\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"cuda/core/_launcher.pyx\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35minit cuda.core._launcher\\x1b[0m\\n\\x1b[1;35mImportError\\x1b[0m: \\x1b[35m/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted\\x1b[0m'), ('Project__BM0118716', 'Worker failed (exit=1). Full log: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0118716/run01/reports/worker_assemble_bins.log\\n/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_5157476c6b199bbd.json --sample Project__BM0118716 --action assemble_bins\\nBIN_MASTER_CHECKPOINT create: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118716.zarr\\nTraceback (most recent call last):\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m198\\x1b[0m, in \\x1b[35m_run_module_as_main\\x1b[0m\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m88\\x1b[0m, in \\x1b[35m_run_code\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m27\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m25\\x1b[0m, in \\x1b[35mmain\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py\"\\x1b[0m, line \\x1b[35m98\\x1b[0m, in \\x1b[35mrun_action\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py\"\\x1b[0m, line \\x1b[35m262\\x1b[0m, in \\x1b[35mensure_bin_master\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/master.py\"\\x1b[0m, line \\x1b[35m85\\x1b[0m, in \\x1b[35massemble_master\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/adapters/assemble.py\"\\x1b[0m, line \\x1b[35m49\\x1b[0m, in \\x1b[35massemble\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/__init__.py\"\\x1b[0m, line \\x1b[35m47\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/datasets.py\"\\x1b[0m, line \\x1b[35m19\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/operations/aggregate.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/__init__.py\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/aspect.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/__init__.py\"\\x1b[0m, line \\x1b[35m35\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/device_init.py\"\\x1b[0m, line \\x1b[35m6\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/cg.py\"\\x1b[0m, line \\x1b[35m5\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/extending.py\"\\x1b[0m, line \\x1b[35m17\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/__init__.py\"\\x1b[0m, line \\x1b[35m10\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/context.py\"\\x1b[0m, line \\x1b[35m15\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/typeof.py\"\\x1b[0m, line \\x1b[35m19\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py\"\\x1b[0m, line \\x1b[35m36\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n  File \\x1b[35m\"cuda/core/_launcher.pyx\"\\x1b[0m, line \\x1b[35m1\\x1b[0m, in \\x1b[35minit cuda.core._launcher\\x1b[0m\\n\\x1b[1;35mImportError\\x1b[0m: \\x1b[35m/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted\\x1b[0m')]"
+  }
+}
+
+ status_assemble_bins.json
+Modified: 2026-12-09 13:13:44
+{
+  "sample": "Project__BM0118666",
+  "action": "assemble_bins",
+  "status": "failed",
+  "error": "ImportError('/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted')",
+  "elapsed_seconds": 15.783119916915894
+}
+
+ status_bin_qc.json
+Modified: 2026-12-09 12:42:47
+{
+  "sample": "Project__BM0118666",
+  "entry_stage": "raw",
+  "action": "bin_qc",
+  "status": "complete",
+  "elapsed_seconds": 320.47096061706543,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+ status_measure_he.json
+Modified: 2026-12-08 22:54:45
+{
+  "sample": "Project__BM0118666",
+  "entry_stage": "raw",
+  "action": "measure_he",
+  "status": "complete",
+  "elapsed_seconds": 89.00245809555054,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+ status_ingest_raw.json
+Modified: 2026-12-08 22:51:17
+{
+  "sample": "Project__BM0118666",
+  "entry_stage": "raw",
+  "action": "ingest_raw",
+  "status": "complete",
+  "elapsed_seconds": 173.3086223602295,
+  "environment": {
+    "python": "3.13.7 (main, Sep 18 2025, 19:47:49) [Clang 20.1.4 ]",
+    "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "anndata": "0.12.11",
+      "zarr": "3.1.6",
+      "spatialdata": "0.7.2",
+      "spatialdata-io": "0.6.0",
+      "scanpy": "1.12.1",
+      "scvi-tools": "1.5.0.post1",
+      "rapids-singlecell": "not installed in this kernel",
+      "dask-cuda": "26.4.0",
+      "dask": "2026.1.1",
+      "distributed": "2026.1.1",
+      "fsspec": "2026.3.0",
+      "s3fs": "2026.3.0",
+      "torch": "2.11.0",
+      "tensorflow": "2.21.0",
+      "stardist": "0.9.2",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "openslide-python": "1.4.6",
+      "xarray": "2026.4.0",
+      "igraph": "1.0.0",
+      "leidenalg": "0.11.0"
+    },
+    "pipeline_version": "0.4.1-review"
+  }
+}
+
+Latest worker log: worker_assemble_bins.log
+Modified: 2026-12-09 13:13:46
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_5157476c6b199bbd.json --sample Project__BM0118666 --action assemble_bins
+BIN_MASTER_CHECKPOINT create: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/zarr_files/BM0118666.zarr
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py", line 27, in <module>
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py", line 25, in main
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py", line 98, in run_action
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py", line 262, in ensure_bin_master
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/master.py", line 85, in assemble_master
+  File "/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/adapters/assemble.py", line 49, in assemble
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/__init__.py", line 47, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/datasets.py", line 19, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/operations/aggregate.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/__init__.py", line 1, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/xrspatial/aspect.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/__init__.py", line 35, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/device_init.py", line 6, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/cg.py", line 5, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/extending.py", line 17, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/__init__.py", line 10, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/context.py", line 15, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/numba_cuda/numba/cuda/typing/typeof.py", line 19, in <module>
+  File "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/__init__.py", line 36, in <module>
+  File "cuda/core/_launcher.pyx", line 1, in init cuda.core._launcher
+ImportError: /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted
+
+
+
