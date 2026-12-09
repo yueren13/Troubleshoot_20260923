@@ -1,0 +1,13 @@
+###====###
+
+PY="/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python"
+
+"$PY" scipy_concurrency_probe.py --confirm
+
+
+###=====###
+
+"$PY" scipy_concurrency_probe.py \
+    --confirm \
+    --suite scanpy \
+    --cases serial parallel staggered warmed
