@@ -11,3 +11,65 @@ PY="/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin
     --confirm \
     --suite scanpy \
     --cases serial parallel staggered warmed
+
+
+
+###======###
+
+PY="/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python"
+
+"$PY" -B - <<'PY'
+import sys
+import psutil
+from pathlib import Path
+from importlib.metadata import version, PackageNotFoundError
+
+print("=== Current UV environment ===")
+print("Python:", sys.executable)
+
+for name in [
+    "jupyter-server",
+    "jupyterlab",
+    "notebook",
+    "ipykernel",
+    "scipy",
+    "scanpy",
+]:
+    try:
+        print(name, version(name))
+    except PackageNotFoundError:
+        print(name, "Not installed")
+
+print("\n=== Visible Jupyter server processes ===")
+
+entrypoints = {
+    "jupyter-lab",
+    "jupyter-server",
+    "jupyter-notebook",
+    "jupyterhub-singleuser",
+    "jupyterlab",
+    "jupyter_server",
+    "notebook",
+}
+
+for p in psutil.process_iter(
+    ["pid", "ppid", "exe", "cmdline"]
+):
+    try:
+        args = p.info["cmdline"] or []
+        matches = [
+            a for a in args[:4]
+            if Path(a).name in entrypoints
+        ]
+
+        if matches:
+            print({
+                "pid": p.info["pid"],
+                "ppid": p.info["ppid"],
+                "executable": p.info["exe"],
+                "entrypoints": matches,
+            })
+
+    except (psutil.NoSuchProcess, psutil.AccessDenied):
+        continue
+PY
