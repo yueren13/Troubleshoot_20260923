@@ -806,4 +806,25 @@ Traceback (most recent call last):
 ImportError: /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/cuda/core/cu13/_kernel_arg_handler.cpython-313-x86_64-linux-gnu.so: cannot open shared object file: Operation not permitted
 
 
+###========###
 
+import sys
+import subprocess
+
+print("Python:", sys.executable)
+
+result = subprocess.run(
+    [
+        sys.executable,
+        "-u",
+        "-c",
+        "import spatialdata; print('SPATIALDATA_IMPORT_OK')"
+    ],
+    capture_output=True,
+    text=True,
+    timeout=180
+)
+
+print("Return code:", result.returncode)
+print(result.stdout)
+print(result.stderr)
