@@ -1,0 +1,12 @@
+AssertionError                            Traceback (most recent call last)
+Cell In[1], line 16
+     12 AXES = ('image_mpp_x', 'image_mpp_y')
+     13 FIELDS = ('image_mpp_mode', *AXES, 'source_mpp', 'tenx_to_image_affine')
+     14 
+     15 assert ROOT.is_dir(), ROOT
+---> 16 assert WORKSPACE.is_dir(), WORKSPACE
+     17 assert LAST_RESOLVED.is_file(), LAST_RESOLVED
+     18 assert Path(sys.prefix).resolve() == EXPECTED_PYTHON.parent.parent.resolve(), (
+     19     'Wrong notebook kernel. Select the existing gpu_env/.venv kernel.', sys.executable, sys.prefix)
+
+AssertionError: /home/domino/Projects/ShortProject/visiumhd_vendorcompare/Singulomics/P-20260107-0001/VisiumHDProjectCenter01
