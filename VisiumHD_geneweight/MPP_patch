@@ -38,3 +38,113 @@ for row in project["rows"]:
         ]
     })
 PY
+
+###=====###
+
+{
+  "mode": "EXECUTE",
+  "action": "ingest_raw",
+  "samples": [
+    "Project__BM0136506"
+  ],
+  "python": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+  "gpu_ids": [],
+  "ram_estimate_source": "user_configured_unverified",
+  "workers": 1,
+  "threads_per_job": 2,
+  "usable_cpu_threads": 88,
+  "usable_ram_gib": 329.2057518005371,
+  "reason": "Configured RAM estimate supplied (not a hard limit; measurement provenance must be reviewed).",
+  "worker_launch_mode": "standard",
+  "startup_gate": "none",
+  "runtime_patch_id": "vhd-v5-runtime-20261013-r1",
+  "startup_timeout_seconds": 300.0,
+  "shared_cache_root": "(per-sample approved scratch; shared across stages)",
+  "gpu_preflight_scope": "not applicable"
+}
+Startup probe log: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0136506/run01/reports/startup/ingest_raw/20261209T024233_782561Z_cb339aef/imports.log | deadline: 300 seconds
+VHD_RUNTIME {"executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python", "prefix": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv", "base_prefix": "/opt/tbio/domino_202511/uv-python/cpython-3.13.7-linux-x86_64-gnu"}
+BEGIN_IMPORT numpy
+END_IMPORT numpy 0.38 seconds
+BEGIN_IMPORT pandas
+END_IMPORT pandas 1.66 seconds
+BEGIN_IMPORT scipy
+END_IMPORT scipy 0.04 seconds
+BEGIN_IMPORT psutil
+END_IMPORT psutil 0.03 seconds
+BEGIN_IMPORT vhd.control.runner
+END_IMPORT vhd.control.runner 0.62 seconds
+BEGIN_IMPORT anndata
+END_IMPORT anndata 11.19 seconds
+BEGIN_IMPORT zarr
+END_IMPORT zarr 0.00 seconds
+BEGIN_IMPORT spatialdata
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:531: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  left = partial(_left_join_spatialelement_table)
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:532: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  left_exclusive = partial(_left_exclusive_join_spatialelement_table)
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:533: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  inner = partial(_inner_join_spatialelement_table)
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:534: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  right = partial(_right_join_spatialelement_table)
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:535: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  right_exclusive = partial(_right_exclusive_join_spatialelement_table)
+END_IMPORT spatialdata 15.37 seconds
+BEGIN_IMPORT geopandas
+END_IMPORT geopandas 0.00 seconds
+BEGIN_IMPORT shapely
+END_IMPORT shapely 0.00 seconds
+BEGIN_IMPORT dask
+END_IMPORT dask 0.00 seconds
+BEGIN_IMPORT h5py
+END_IMPORT h5py 0.00 seconds
+BEGIN_IMPORT pyarrow
+END_IMPORT pyarrow 0.00 seconds
+BEGIN_IMPORT scanpy
+END_IMPORT scanpy 5.74 seconds
+BEGIN_IMPORT scipy.linalg
+END_IMPORT scipy.linalg 0.00 seconds
+BEGIN_IMPORT scipy.sparse.linalg
+END_IMPORT scipy.sparse.linalg 0.00 seconds
+VHD_IMPORT_TIMINGS [{"module": "numpy", "seconds": 0.38095168792642653}, {"module": "pandas", "seconds": 1.6628722972236574}, {"module": "scipy", "seconds": 0.03691099095158279}, {"module": "psutil", "seconds": 0.034961966099217534}, {"module": "vhd.control.runner", "seconds": 0.6245711799710989}, {"module": "anndata", "seconds": 11.193391881883144}, {"module": "zarr", "seconds": 8.230307139456272e-05}, {"module": "spatialdata", "seconds": 15.371903838822618}, {"module": "geopandas", "seconds": 0.00013928604312241077}, {"module": "shapely", "seconds": 8.949381299316883e-05}, {"module": "dask", "seconds": 4.4011976569890976e-05}, {"module": "h5py", "seconds": 3.625103272497654e-05}, {"module": "pyarrow", "seconds": 4.547205753624439e-05}, {"module": "scanpy", "seconds": 5.735789622878656}, {"module": "scipy.linalg", "seconds": 5.02830371260643e-05}, {"module": "scipy.sparse.linalg", "seconds": 9.074388071894646e-05}]
+VHD_IMPORTS_OK
+{
+  "worker_import_preflight": "passed",
+  "runtime_patch_id": "vhd-v5-runtime-20261013-r1",
+  "executable": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python",
+  "prefix": "/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv",
+  "base_prefix": "/opt/tbio/domino_202511/uv-python/cpython-3.13.7-linux-x86_64-gnu",
+  "modules": [
+    "numpy",
+    "pandas",
+    "scipy",
+    "psutil",
+    "vhd.control.runner",
+    "anndata",
+    "zarr",
+    "spatialdata",
+    "geopandas",
+    "shapely",
+    "dask",
+    "h5py",
+    "pyarrow",
+    "scanpy",
+    "scipy.linalg",
+    "scipy.sparse.linalg"
+  ],
+  "log": "/stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0136506/run01/reports/startup/ingest_raw/20261209T024233_782561Z_cb339aef/imports.log",
+  "scientific_execution_tested": false
+}
+FAILED Project__BM0136506 / ingest_raw
+RuntimeError: Some samples failed; no later actions were launched.
+[('Project__BM0136506', 'Worker failed (exit=1). Full log: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0136506/run01/reports/worker_ingest_raw.log\n/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_9d3434ca831f1306.json --sample Project__BM0136506 --action ingest_raw\nEARLY_INGEST_IMPORT_BEGIN host=268b3c3e484f pid=10014 python=/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python\nBEGIN_IMPORT vhd.bin_master\nEND_IMPORT vhd.bin_master /home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py\nBEGIN_IMPORT vhd.io\nEND_IMPORT vhd.io /home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/io.py\nBEGIN_IMPORT scanpy\nEND_IMPORT scanpy /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/scanpy/__init__.py\nBEGIN_IMPORT scipy.linalg\nEND_IMPORT scipy.linalg /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/scipy/linalg/__init__.py\nBEGIN_IMPORT scipy.sparse.linalg\nEND_IMPORT scipy.sparse.linalg /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/__init__.py\nEARLY_INGEST_IMPORT_OK\nINGEST_DISPATCH_BEGIN\n<tifffile.TiffPage 0 @8> <tifffile.imagej_metadata> raised ValueError(\'invalid ImageJ metadata\')\n<tifffile.TiffFile \'BM0136506.tif\'> <imagej_metadata> raised TypeError(\'cannot convert dictionary update sequence element #0 to a sequence\')\nTraceback (most recent call last):\n  File \x1b[35m"<frozen runpy>"\x1b[0m, line \x1b[35m198\x1b[0m, in \x1b[35m_run_module_as_main\x1b[0m\n  File \x1b[35m"<frozen runpy>"\x1b[0m, line \x1b[35m88\x1b[0m, in \x1b[35m_run_code\x1b[0m\n  File \x1b[35m"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py"\x1b[0m, line \x1b[35m27\x1b[0m, in \x1b[35m<module>\x1b[0m\n    if __name__==\'__main__\': \x1b[31mmain\x1b[0m\x1b[1;31m()\x1b[0m\n                             \x1b[31m~~~~\x1b[0m\x1b[1;31m^^\x1b[0m\n  File \x1b[35m"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py"\x1b[0m, line \x1b[35m25\x1b[0m, in \x1b[35mmain\x1b[0m\n    print(\x1b[31mrun_action\x1b[0m\x1b[1;31m(project,args.sample,args.action)\x1b[0m,flush=True)\n          \x1b[31m~~~~~~~~~~\x1b[0m\x1b[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\x1b[0m\n  File \x1b[35m"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py"\x1b[0m, line \x1b[35m79\x1b[0m, in \x1b[35mrun_action\x1b[0m\n    result=ingest(cfg,spec)\n  File \x1b[35m"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/io.py"\x1b[0m, line \x1b[35m83\x1b[0m, in \x1b[35mingest\x1b[0m\n    info = image_info(spec[\'image\'], spec.get(\'image_mpp_override\'))\n  File \x1b[35m"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/images.py"\x1b[0m, line \x1b[35m33\x1b[0m, in \x1b[35mimage_info\x1b[0m\n    raise ValueError(\'Supply image_mpp_override=[mpp_x,mpp_y]; do not guess from objective power.\')\n\x1b[1;35mValueError\x1b[0m: \x1b[35mSupply image_mpp_override=[mpp_x,mpp_y]; do not guess from objective power.\x1b[0m')]
+[
+  {
+    "sample": "Project__BM0136506",
+    "action": "ingest_raw",
+    "status": "failed",
+    "error": "RuntimeError: Some samples failed; no later actions were launched.\n[('Project__BM0136506', 'Worker failed (exit=1). Full log: /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/work/vhd/Project/BM0136506/run01/reports/worker_ingest_raw.log\\n/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python -m vhd.compute.worker --project /stash/results/dev/reny28/2026/vendor_ev_visiumhd/P-20260107-0001/control/run01/resolved_project_9d3434ca831f1306.json --sample Project__BM0136506 --action ingest_raw\\nEARLY_INGEST_IMPORT_BEGIN host=268b3c3e484f pid=10014 python=/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python\\nBEGIN_IMPORT vhd.bin_master\\nEND_IMPORT vhd.bin_master /home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/bin_master.py\\nBEGIN_IMPORT vhd.io\\nEND_IMPORT vhd.io /home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/io.py\\nBEGIN_IMPORT scanpy\\nEND_IMPORT scanpy /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/scanpy/__init__.py\\nBEGIN_IMPORT scipy.linalg\\nEND_IMPORT scipy.linalg /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/scipy/linalg/__init__.py\\nBEGIN_IMPORT scipy.sparse.linalg\\nEND_IMPORT scipy.sparse.linalg /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/__init__.py\\nEARLY_INGEST_IMPORT_OK\\nINGEST_DISPATCH_BEGIN\\n<tifffile.TiffPage 0 @8> <tifffile.imagej_metadata> raised ValueError(\\'invalid ImageJ metadata\\')\\n<tifffile.TiffFile \\'BM0136506.tif\\'> <imagej_metadata> raised TypeError(\\'cannot convert dictionary update sequence element #0 to a sequence\\')\\nTraceback (most recent call last):\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m198\\x1b[0m, in \\x1b[35m_run_module_as_main\\x1b[0m\\n  File \\x1b[35m\"<frozen runpy>\"\\x1b[0m, line \\x1b[35m88\\x1b[0m, in \\x1b[35m_run_code\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m27\\x1b[0m, in \\x1b[35m<module>\\x1b[0m\\n    if __name__==\\'__main__\\': \\x1b[31mmain\\x1b[0m\\x1b[1;31m()\\x1b[0m\\n                             \\x1b[31m~~~~\\x1b[0m\\x1b[1;31m^^\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/compute/worker.py\"\\x1b[0m, line \\x1b[35m25\\x1b[0m, in \\x1b[35mmain\\x1b[0m\\n    print(\\x1b[31mrun_action\\x1b[0m\\x1b[1;31m(project,args.sample,args.action)\\x1b[0m,flush=True)\\n          \\x1b[31m~~~~~~~~~~\\x1b[0m\\x1b[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\x1b[0m\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/control/runner.py\"\\x1b[0m, line \\x1b[35m79\\x1b[0m, in \\x1b[35mrun_action\\x1b[0m\\n    result=ingest(cfg,spec)\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/io.py\"\\x1b[0m, line \\x1b[35m83\\x1b[0m, in \\x1b[35mingest\\x1b[0m\\n    info = image_info(spec[\\'image\\'], spec.get(\\'image_mpp_override\\'))\\n  File \\x1b[35m\"/home/domino/reny28/Projects/ShortProject/VisiumHD_pipeline_test/VisiumHD_Pipeline_v5_1_Dual_Method_20261104/vhd/images.py\"\\x1b[0m, line \\x1b[35m33\\x1b[0m, in \\x1b[35mimage_info\\x1b[0m\\n    raise ValueError(\\'Supply image_mpp_override=[mpp_x,mpp_y]; do not guess from objective power.\\')\\n\\x1b[1;35mValueError\\x1b[0m: \\x1b[35mSupply image_mpp_override=[mpp_x,mpp_y]; do not guess from objective power.\\x1b[0m')]"
+  }
+]
+
+
