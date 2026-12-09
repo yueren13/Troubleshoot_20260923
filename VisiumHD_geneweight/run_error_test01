@@ -73,3 +73,16 @@ for p in psutil.process_iter(
     except (psutil.NoSuchProcess, psutil.AccessDenied):
         continue
 PY
+
+=== Current UV environment ===
+Python: /home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/bin/python
+jupyter-server 2.21.1
+jupyterlab 4.6.6
+notebook 7.6.5
+ipykernel 6.31.0
+scipy 1.17.1
+scanpy 1.12.1
+
+=== Visible Jupyter server processes ===
+{'pid': 125, 'ppid': 111, 'executable': '/opt/tbio/domino_202511/uv-python/cpython-3.13.7-linux-x86_64-gnu/bin/python3.13', 'entrypoints': ['/opt/tbio/domino_202511/binaries/uv-tools/jupyter-lab']}
+
