@@ -27,3 +27,72 @@ SystemExit: 1
 ###======###
 
 %run ./install_vhd_automatic_reference_mpp_r2.py
+
+###======###
+
+from pathlib import Path
+from datetime import datetime
+import json
+
+from vhd.control.manifest import sample_layout
+
+center = setup["center"]
+state = center.snapshot()
+project = state["project"]
+
+print("Workspace:", center.workspace)
+print("Revision:", state["revision"])
+
+for row in project["rows"]:
+    key = row["sample_key"]
+    paths = sample_layout(project, row)
+
+    print("\n" + "=" * 80)
+    print("SAMPLE:", key)
+
+    # Check important intermediate files.
+    for name in [
+        "02_qc_complete.json",
+        "bins_qc_obs.parquet",
+        "bins_annotated_obs.parquet",
+    ]:
+        p = Path(paths["work"]) / name
+        print(name, ":", "EXISTS" if p.exists() else "MISSING")
+
+    store = Path(paths["store"])
+    print("Zarr:", store)
+    print("Zarr exists:", store.exists())
+
+    # Current controller execution records.
+    print("\nController jobs:")
+    jobs = state.get("jobs", {}).get(key, {})
+    print(json.dumps(jobs, indent=2, default=str)[-6000:])
+
+    # Latest scientific status records.
+    report = Path(paths["report"])
+    statuses = sorted(
+        report.glob("status_*.json"),
+        key=lambda p: p.stat().st_mtime,
+        reverse=True,
+    )
+
+    for p in statuses[:4]:
+        print("\n", p.name)
+        print("Modified:", datetime.fromtimestamp(p.stat().st_mtime))
+        print(p.read_text()[-3000:])
+
+    # Most recent scientific worker log.
+    logs = sorted(
+        report.glob("worker_*.log"),
+        key=lambda p: p.stat().st_mtime,
+        reverse=True,
+    )
+
+    if logs:
+        p = logs[0]
+        print("\nLatest worker log:", p.name)
+        print("Modified:", datetime.fromtimestamp(p.stat().st_mtime))
+
+        with p.open("rb") as f:
+            f.seek(max(0, p.stat().st_size - 12000))
+            print(f.read().decode("utf-8", errors="replace"))
