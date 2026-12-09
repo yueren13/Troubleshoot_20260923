@@ -10,3 +10,9 @@ Cell In[1], line 16
      19     'Wrong notebook kernel. Select the existing gpu_env/.venv kernel.', sys.executable, sys.prefix)
 
 AssertionError: /home/domino/Projects/ShortProject/visiumhd_vendorcompare/Singulomics/P-20260107-0001/VisiumHDProjectCenter01
+
+
+
+###======###
+
+%run ./install_vhd_automatic_reference_mpp.py
