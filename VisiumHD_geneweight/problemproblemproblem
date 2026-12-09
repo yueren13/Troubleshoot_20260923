@@ -22,3 +22,8 @@ INSTALL BLOCKED: ValueError: Could not identify a unique patched reference-MPP i
 An exception has occurred, use %tb to see the full traceback.
 
 SystemExit: 1
+
+
+###======###
+
+%run ./install_vhd_automatic_reference_mpp_r2.py
