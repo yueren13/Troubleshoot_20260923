@@ -1,0 +1,32 @@
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:531: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  left = partial(_left_join_spatialelement_table)
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:532: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  left_exclusive = partial(_left_exclusive_join_spatialelement_table)
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:533: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  inner = partial(_inner_join_spatialelement_table)
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:534: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  right = partial(_right_join_spatialelement_table)
+/home/domino/reny28/Projects/Visium_projects/TBIO-8057/env/gpu_env/.venv/lib/python3.13/site-packages/spatialdata/_core/query/relational_query.py:535: FutureWarning: functools.partial will be a method descriptor in future Python versions; wrap it in enum.member() if you want to preserve the old behavior
+  right_exclusive = partial(_right_exclusive_join_spatialelement_table)
+---------------------------------------------------------------------------
+ValueError                                Traceback (most recent call last)
+Cell In[2], line 1
+----> 1 versions = qa.environment()
+      2 inv = qa.preflight()
+      3 display(inv[["sample","batch","role","required_ready","mask_exists","sparse_mask_exists","affine_exists","native_point_inventory","excluded_points_in_command"]])
+
+File ~/reny28/Projects/Visium_projects/TBIO-8057/code/python/23F_PanIKZF_SegTraQ_All12_Notebooks/panikzf_segtraq_audit.py:83, in environment()
+     81 signatures['SegTraQ']=str(inspect.signature(segtraq.SegTraQ))
+     82 needed={'images_key','tables_key','tables_cell_id_key','shapes_key','points_key','points_z_key','nucleus_shapes_key','filter_low_quality_transcripts'}
+---> 83 require(needed.issubset(inspect.signature(segtraq.SegTraQ).parameters), 'Installed SegTraQ constructor differs from documented API; inspect signatures')
+     84 require('border_admixture_score_kwargs' in inspect.signature(segtraq.SegTraQ.run_region_similarity).parameters,'SegTraQ region API incompatible')
+     85 jwrite(dict(versions=versions,signatures=signatures),OUT/'environment.json')
+
+File ~/reny28/Projects/Visium_projects/TBIO-8057/code/python/23F_PanIKZF_SegTraQ_All12_Notebooks/panikzf_segtraq_audit.py:34, in require(ok, msg)
+     33 def require(ok, msg):
+---> 34     if not ok: raise ValueError(msg)
+
+ValueError: Installed SegTraQ constructor differs from documented API; inspect signatures
+
+#installed by "from importlib.metadata import version print(version("segtraq"))" 
+segtraq version 0.0.4
