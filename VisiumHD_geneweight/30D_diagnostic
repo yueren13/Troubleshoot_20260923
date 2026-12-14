@@ -1,0 +1,81 @@
+##====section 1=====##
+
+import numpy as np
+from threadpoolctl import threadpool_limits
+
+# Disable PyDESeq2 multiprocessing.
+cfg.N_CPUS = 1
+
+# Test the actual historical tumor pseudobulk.
+store = co.load_aggregates()
+counts, detected, n_cells = co.get_population(store, "Tumor")
+
+pairs = co.pair_indices(
+    co.cohort_mask("all_historical", "pan_cancer")
+    & co.eligible(counts, n_cells, formal=True)
+)
+
+frame = co.effect_frame(
+    store["genes"], counts, detected, n_cells, pairs
+)
+
+# Use a small subset of eligible genes for compatibility testing only.
+eligible = np.flatnonzero(frame["passes_gene_filter"].to_numpy())
+
+rng = np.random.default_rng(42)
+selected = rng.choice(
+    eligible,
+    size=min(512, len(eligible)),
+    replace=False
+)
+
+mask = np.zeros(len(store["genes"]), dtype=bool)
+mask[selected] = True
+
+print("Patient pairs:", len(pairs))
+print("Testing genes:", mask.sum())
+
+with threadpool_limits(limits=1):
+    test = co.fit_deseq(
+        counts, store["genes"], pairs, mask
+    )
+
+n_valid = np.isfinite(
+    test["pvalue"].to_numpy(dtype=float)
+).sum()
+
+print("Valid P values:", n_valid)
+assert n_valid > 0, "PyDESeq2 compatibility test failed."
+
+print("PASS: Serial PyDESeq2 execution works.")
+
+##====section 2=====##
+
+cfg.N_CPUS = 1
+
+with threadpool_limits(limits=1):
+    summary = co.expression_analysis()
+
+display(summary.groupby(["track", "status"]).size())
+
+failed = summary[
+    summary["status"].str.contains("model_failed")
+]
+
+print("Failed models:", len(failed))
+
+display(
+    failed[
+        ["contrast_id", "status", "error"]
+    ]
+)
+
+co.js(
+    {
+        "effective_n_cpus": 1,
+        "execution_mode": "serial",
+        "reason": "Avoid Joblib BrokenProcessPool error",
+        "failed_models": int(len(failed))
+    },
+    "tables/30D_execution_settings.json"
+)
