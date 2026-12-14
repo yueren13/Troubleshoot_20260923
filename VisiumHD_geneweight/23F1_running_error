@@ -33,7 +33,7 @@ segtraq version 0.0.4
 
 
 uv lock --dry-run --upgrade-package "segtraq==0.07"
-  × No solution found when resolving dependencies for split (markers: python_full_version >= '3.14' and platform_machine != 'arm64'
+  No solution found when resolving dependencies for split (markers: python_full_version >= '3.14' and platform_machine != 'arm64'
   │ and sys_platform == 'darwin'):
   ╰─▶ Because only the following versions of segtraq[rctd] are available:
           segtraq[rctd]<=0.0.4
@@ -42,8 +42,33 @@ uv lock --dry-run --upgrade-package "segtraq==0.07"
           segtraq[rctd]==0.0.7
           segtraq[rctd]==0.0.8
           segtraq[rctd]==0.0.9
-      and your project depends on segtraq[rctd]>=0.0.4, we can conclude that your project depends on segtraq>=0.0.4.
-      And because your project depends on segtraq==0.7, we can conclude that your project's requirements are unsatisfiable.
+      and segtraq==0.0.7 depends on spatialdata>=0.8.0, we can conclude that all of:
+          segtraq<0.0.4
+          segtraq>0.0.6
+      , spatialdata<0.8.0, segtraq[rctd]>=0.0.4,<0.0.8 are incompatible.
+      And because only the following versions of spatialdata[extra] are available:
+          spatialdata[extra]<=0.7.2
+          spatialdata[extra]==0.7.3
+          spatialdata[extra]==0.8.0
+          spatialdata[extra]==0.9.0
+      we can conclude that all of:
+          segtraq<0.0.4
+          segtraq>0.0.6
+      , segtraq[rctd]>=0.0.4,<0.0.8, spatialdata[extra]>=0.7.2,<0.8.0 are incompatible.
+      And because spatialdata>=0.8.0 depends on ome-zarr>=0.16.0 and ome-zarr>=0.16, we can conclude that ome-zarr<0.16.0, all of:
+          segtraq<0.0.4
+          segtraq>0.0.6,<0.0.8
+          segtraq>0.0.8
+      , segtraq[rctd]>=0.0.4,<0.0.9, spatialdata[extra]>=0.7.2 are incompatible.
+      And because your project depends on ome-zarr==0.13.0 and segtraq[rctd]>=0.0.4, we can conclude that your project, all of:
+          segtraq<0.0.4
+          segtraq>0.0.6,<0.0.8
+      , spatialdata[extra]>=0.7.2 are incompatible.
+      And because your project depends on segtraq==0.0.7 and spatialdata[extra]>=0.7.2, we can conclude that your project's
+      requirements are unsatisfiable.
+
+      hint: Pre-releases are available for `spatialdata` in the requested range (e.g., 0.9.1a1), but pre-releases weren't enabled
+      (try: `--prerelease=allow`)
 
       hint: While the active Python version is 3.13, the resolution failed for other Python versions supported by your project.
       Consider limiting your project's supported Python versions using `requires-python`.
